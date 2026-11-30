@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+core
+core.*
+*.log
+.DS_Store
+*.tmp
+docs/*.pdf
+docs/*.docx
