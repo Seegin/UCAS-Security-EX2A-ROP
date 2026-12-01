@@ -1,0 +1,6 @@
+{
+  "include": ["exploits"],
+  "stubPath": "typings",
+  "reportMissingImports": false,
+  "reportMissingModuleSource": false
+}
