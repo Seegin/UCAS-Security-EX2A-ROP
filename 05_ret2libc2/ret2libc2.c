@@ -24,7 +24,8 @@ int main(void)
 
     printf("Something surprise here, but I don't think it will work.\n");
     printf("What do you think ?");
-    gets(buf1);
+    /* intentional lab vulnerability: gets() is the exercise */
+    gets(buf1);  // nosemgrep
 
     return 0;
 }

@@ -24,7 +24,8 @@ int main(void)
 
     printf("No surprise anymore, system disappeard QQ.\n");
     printf("Can you find it !?");
-    gets(buf1);
+    /* intentional lab vulnerability: gets() is the exercise */
+    gets(buf1);  // nosemgrep
 
     return 0;
 }

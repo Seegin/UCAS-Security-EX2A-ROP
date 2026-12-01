@@ -11,7 +11,8 @@ int main(void)
     char buf[100];
 
     printf("No system for you this time !!!\n");
-    gets(buf);
+    /* intentional lab vulnerability: gets() is the exercise */
+    gets(buf);  // nosemgrep
     strncpy(buf2, buf, 100);
     printf("bye bye ~");
 

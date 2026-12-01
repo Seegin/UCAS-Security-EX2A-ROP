@@ -5,6 +5,13 @@ ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 IMAGE="rop-ex2a-env:latest"
 cd "$ROOT"
 
+# Some archive tools drop the executable bit; the challenge binaries are ELF
+# exercises that must be runnable.  Restore it defensively.
+chmod +x 01_ret2text/ret2text 02_ret2shellcode/ret2shellcode \
+         03_ret2syscall/ret2syscall 04_ret2libc1/ret2libc1 \
+         05_ret2libc2/ret2libc2 06_ret2libc3/ret2libc3 \
+         07_medium_ret2csu/level5 08_advanced_srop/smallest 2>/dev/null || true
+
 if ! docker image inspect "$IMAGE" >/dev/null 2>&1; then
     echo "[*] image $IMAGE not found, building it ..."
     docker build -t "$IMAGE" docker/

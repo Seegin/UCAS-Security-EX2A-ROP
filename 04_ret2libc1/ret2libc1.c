@@ -24,7 +24,8 @@ int main(void)
     char buf1[100];
 
     printf("RET2LIBC >_<\n");
-    gets(buf1);
+    /* intentional lab vulnerability: gets() is the exercise */
+    gets(buf1);  // nosemgrep
 
     return 0;
 }

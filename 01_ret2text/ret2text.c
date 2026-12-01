@@ -21,7 +21,8 @@ int main(void)
     char buf[100];
 
     printf("There is something amazing here, do you know anything?\n");
-    gets(buf);
+    /* intentional lab vulnerability: gets() is the exercise */
+    gets(buf);  // nosemgrep
     printf("Maybe I will tell you next time !");
 
     return 0;

@@ -12,7 +12,8 @@ int main(void)
 
     printf("This time, no system() and NO SHELLCODE!!!\n");
     printf("What do you plan to do?\n");
-    gets(buf);
+    /* intentional lab vulnerability: gets() is the exercise */
+    gets(buf);  // nosemgrep
 
     return 0;
 }
