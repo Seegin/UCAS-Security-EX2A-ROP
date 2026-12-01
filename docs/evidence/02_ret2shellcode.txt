@@ -1,0 +1,21 @@
+
+==============================================================================
+  02_ret2shellcode/ret2shellcode
+==============================================================================
+RELRO:      Partial RELRO
+Stack:      No canary found
+NX:         NX enabled on new kernels
+PIE:        No PIE (0x8048000)
+Stack:      Executable
+RWX:        Has RWX segments
+Stripped:   No
+Debuginfo:  Yes
+[*] shellcode (44 bytes)
+[*] offsets: first main=112, re-entered main=116
+[x] Starting local process '/workspace/02_ret2shellcode/ret2shellcode'
+[+] Starting local process '/workspace/02_ret2shellcode/ret2shellcode': pid 15
+[*] stack pointers in leak: ['0xfff96b24', '0xfff96b24', '0xfff96b24', '0xfff96b1c', '0xfff96efb', '0xfff96f25']
+[+] attempt 1: using stack buffer 0xfff96b24
+[+] [ret2shellcode] shell confirmed: bye bye ~PWNED::ret2shellcode
+    uid=0(root) gid=0(root) groups=0(root)
+[*] Stopped process '/workspace/02_ret2shellcode/ret2shellcode' (pid 15)
