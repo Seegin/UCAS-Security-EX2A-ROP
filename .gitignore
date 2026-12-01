@@ -1,9 +1,15 @@
 __pycache__/
 *.pyc
+.venv/
+venv/
 core
 core.*
 *.log
-.DS_Store
 *.tmp
+.DS_Store
 docs/*.pdf
 docs/*.docx
+dist/
+*.zip
+
+.ruff_cache/
