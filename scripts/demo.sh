@@ -26,7 +26,7 @@ for s in 01_ret2text 02_ret2shellcode 03_ret2syscall 04_ret2libc1 \
     docker run --rm -e TERM=xterm \
         -v "$ROOT":/workspace -w /workspace/exploits \
         "$IMAGE" python3 -u "$s.py" || true
-    sleep 0.6
+    sleep 2
 done
 
 printf '\n\033[1;32m'
